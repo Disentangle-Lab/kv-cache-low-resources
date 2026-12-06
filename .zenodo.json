@@ -1,0 +1,29 @@
+{
+  "title": "Cross-Lingual Calibration Bias in Low-Rank KV-Cache Compression for Low-Resource Languages",
+  "upload_type": "software",
+  "description": "<p>Systematic empirical study of low-rank KV-cache compression across English, Spanish, Finnish and Ayacucho Quechua, replicated on two LLM architectures with identical KV-cache geometry (Qwen3-1.7B and Llama-3.2-3B). It shows that Values carry strong cross-lingual calibration bias while Keys are close to language-agnostic once position 0 is protected, and evaluates the effect on FLORES-200, SIB-200 and machine translation. The repository includes notebooks, results, figures and the manuscript source.</p><p><strong>License:</strong> Apache-2.0 (starting with v1.1.1; earlier releases up to v1.1.0 were published under the MIT license).</p>",
+  "creators": [
+    {
+      "name": "Contreras, Maria",
+      "affiliation": "Disentangle Lab",
+      "orcid": "0009-0003-0749-4971"
+    }
+  ],
+  "keywords": [
+    "KV-cache compression",
+    "low-rank",
+    "calibration bias",
+    "multilingual",
+    "Quechua",
+    "low-resource languages"
+  ],
+  "license": "apache-2.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Disentangle-Lab/kv-cache-low-resources",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
